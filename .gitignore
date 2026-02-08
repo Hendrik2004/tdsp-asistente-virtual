@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+venv/
+
+# Data (NO subir datos pesados)
+data/raw/
+data/interim/
+data/processed/
+*.parquet
+*.csv
+
+# Models / indexes
+*.faiss
+*.index
+models/
+indexes/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
